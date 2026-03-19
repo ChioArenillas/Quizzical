@@ -11,6 +11,7 @@ https://opentdb.com/api_config.php
 Aquí seleccionas lo que quieres que te devuelva la API, la cantidad de preguntas, tipo... y te genera la API
 
 # Funcionalidades:
+REACT
 - Two screens (start & Questions)
 - Pull 5 questions from OTDB API (Trivia API)
 - When click "Check Answers" dale color a las respuestas correctas o incorrectas y cambia el botón a Play Again
